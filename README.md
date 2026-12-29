@@ -1,16 +1,14 @@
-## Hi there 👋
+# Humberto Cardoso
 
-<!--
-**HumbertoCardoso/HumbertoCardoso** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Automação de processos, dados e IA aplicada à indústria.
 
-Here are some ideas to get you started:
+Trabalho com orçamentos industriais, planilhas, Python, VBA e organização visual de dados. Meu foco é transformar tarefa repetitiva em ferramenta simples de usar.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## O que eu construo
+- Automação de planilhas e relatórios
+- Análise de conversão de orçamentos
+- Busca e reaproveitamento de desenhos e orçamentos antigos
+- Ferramentas locais, sem depender de nuvem para dado sensível
+
+## Ferramentas
+Python · VBA · Google Sheets · Excel · SolidWorks · SolidCAM · IA aplicada
